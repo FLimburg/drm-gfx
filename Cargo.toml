@@ -27,7 +27,7 @@ tokio = { version = "1.49.0", features = ["full"], optional = true }
 tokio-threads = ["tokio"]
 
 [dev-dependencies]
-approx = "0.5.1"
+approx = "0.7.0"
 env_logger = "0.11.9"
 console = "0.16.2"
 
